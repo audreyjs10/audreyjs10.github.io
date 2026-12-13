@@ -14,16 +14,13 @@ One tip for my past self would be to attach the snaps for the arduino before sew
 to make sure the pins used for each project which uses the arduinon are spaced apart. This makes it easier to avoid crossing conductive threads.
 
 Paper prototype:
-![prototype](https://github.com/audreyjs10/audreyjs10.github.io/blob/master/assets/img/Frankencat.jpg)
+![prototype](https://github.com/audreyjs10/audreyjs10.github.io/blob/master/assets/img/BNPP.png)
 
 Alligator prototype:
-![Crepe](https://github.com/audreyjs10/audreyjs10.github.io/blob/master/assets/img/FCAP.png)
+![AP](https://github.com/audreyjs10/audreyjs10.github.io/blob/master/assets/img/BNAC.png)
 
-Frankencat while the button is unpressed:
-![Crepe](https://github.com/audreyjs10/audreyjs10.github.io/blob/master/assets/img/FCoff.png)
-
-Frankencat while the button is pressed:
-![Crepe](https://github.com/audreyjs10/audreyjs10.github.io/blob/master/assets/img/FCon.png)
+Bunnicula arduino:
+![back](https://github.com/audreyjs10/audreyjs10.github.io/blob/master/assets/img/BNB.png)
 
 The pattern I used was the Muumade little felt bunny.
 here is the link to the code I used for the music: https://projecthub.arduino.cc/aams86/add-lights-and-spooky-music-to-your-jack-o-lantern-8dea8f#section5
