@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Frankencat: Sally
+title: Frankencat
 author: Audrey Smith
 ---
 
