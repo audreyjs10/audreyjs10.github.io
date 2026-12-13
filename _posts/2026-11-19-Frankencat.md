@@ -13,7 +13,7 @@ One tip for my past self would be to to half stuff the plush before putting the 
 be to move the location of the battery back a bit so it is more easily hidable.
 
 Paper prototype:
-![Crepe](https://github.com/audreyjs10/audreyjs10.github.io/blob/master/assets/img/Frankencat.jpg)
+![prototype](https://github.com/audreyjs10/audreyjs10.github.io/blob/master/assets/img/Frankencat.jpg)
 
 Alligator prototype:
 ![Crepe](https://github.com/audreyjs10/audreyjs10.github.io/blob/master/assets/img/FCAP.png)
